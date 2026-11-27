@@ -1,6 +1,6 @@
 # CineFinder – Data Driven App
 
-CineFinder is a Netflix-inspired desktop film discovery application developed using C++, openFrameworks and the TMDB API for the CodeLab II assessment.
+CineFinder is a desktop film discovery application developed using C++, openFrameworks and the TMDB API for the CodeLab II assessment.
 
 ## Key Features
 - Live movie search and automatic discovery feeds.
