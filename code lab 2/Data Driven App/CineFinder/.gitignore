@@ -1,0 +1,20 @@
+
+# Private API credentials
+bin/data/config.json
+
+# Visual Studio generated files
+.vs/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+
+# Compiled application files
+bin/*.exe
+bin/*.exp
+bin/*.lib
+bin/*.pdb
+
+# Local watchlist data
+bin/data/watchlist.json

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\ofApp.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxBaseGui.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxButton.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxColorPicker.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxGuiGroup.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxInputField.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxLabel.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxPanel.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxSlider.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxSliderGroup.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxToggle.cpp">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TMDBClient.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Watchlist.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SearchInput.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons">
+      <UniqueIdentifier>{AD97A0D7--92E-1-45-57-B-079-C80009656C05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxGui">
+      <UniqueIdentifier>{E50BAFB5--D9E-4-4B-53-9-1FC-352E73E4FEED}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxGui\src">
+      <UniqueIdentifier>{2B5BE1BF--6D1-C-4A-C5-B-A5C-EED07E9F667C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\ofApp.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxBaseGui.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxButton.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxColorPicker.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxGui.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxGuiGroup.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxGuiUtils.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxInputField.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxLabel.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxPanel.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxSlider.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxSliderGroup.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\Users\User\Downloads\of_v20261127_vs_2026_64_release\of_v20261127_vs_2026_64_release\addons\ofxGui\src\ofxToggle.h">
+      <Filter>addons\ofxGui\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Movie.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TMDBClient.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Watchlist.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SearchInput.h">
+      <Filter>src</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="icon.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+  </ItemGroup>
+</Project>
